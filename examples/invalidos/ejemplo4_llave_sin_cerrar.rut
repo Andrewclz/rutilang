@@ -1,0 +1,4 @@
+rutina "Incompleta" {
+  dia lunes {
+    ejercicio "Sentadilla" series 4 reps 8
+  }

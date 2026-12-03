@@ -1,0 +1,5 @@
+rutina "Pecho basico" {
+  dia lunes {
+    ejercicio "Press banca" series 4 reps 10 descanso 60s
+  }
+}

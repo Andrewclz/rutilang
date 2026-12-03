@@ -1,0 +1,10 @@
+# Rutina de fuerza de dos dias
+rutina "Fuerza basica" {
+  dia lunes {
+    ejercicio "Sentadilla" series 4 reps 8 descanso 90s
+    ejercicio "Press banca" series 3 reps 10 descanso 60s
+  }
+  dia jueves {
+    ejercicio "Peso muerto" series 3 reps 5 descanso 120s
+  }
+}

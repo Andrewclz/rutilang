@@ -1,0 +1,12 @@
+rutina "Cuerpo completo" {
+  dia lunes {
+    ejercicio "Dominadas" series 3 reps 8
+  }
+  dia miercoles {
+    ejercicio "Fondos" series 3 reps 12 descanso 45s
+    ejercicio "Plancha" series 3 reps 30
+  }
+  dia viernes {
+    ejercicio "Zancadas" series 4 reps 10 descanso 60s
+  }
+}

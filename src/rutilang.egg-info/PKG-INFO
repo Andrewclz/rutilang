@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: rutilang
+Version: 0.2.0
+Summary: DSL para describir rutinas de ejercicio
+Requires-Python: >=3.10

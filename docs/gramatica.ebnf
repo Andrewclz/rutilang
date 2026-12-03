@@ -1,0 +1,15 @@
+(* RutiLang v0.1 - Gramática *)
+
+(* Estructura *)
+rutina = "rutina" TEXTO "{" dia { dia } "}" ;
+dia = "dia" NOMBRE_DIA "{" ejercicio { ejercicio } "}" ;
+ejercicio = "ejercicio" TEXTO "series" ENTERO "reps" ENTERO [ "descanso" DURACION ] ;
+
+(* Tokens *)
+NOMBRE_DIA = "lunes" | "martes" | "miercoles" | "jueves"
+    | "viernes" | "sabado" | "domingo" ;
+TEXTO = '"' { caracter_sin_comillas } '"' ;
+DURACION = ENTERO "s" ;
+ENTERO = digito { digito } ;
+digito = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9" ;
+COMENTARIO = "#" { caracter_sin_salto } ;   (* se ignora *)

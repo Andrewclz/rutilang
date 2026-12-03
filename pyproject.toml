@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rutilang"
+version = "0.2.0"
+description = "DSL para describir rutinas de ejercicio"
+requires-python = ">=3.10"
+
+[project.scripts]
+rutilang = "rutilang.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

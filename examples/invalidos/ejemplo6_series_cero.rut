@@ -1,0 +1,5 @@
+rutina "Sin series" {
+  dia lunes {
+    ejercicio "Sentadilla" series 0 reps 8
+  }
+}

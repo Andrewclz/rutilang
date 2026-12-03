@@ -1,0 +1,5 @@
+rutina "Dia mal escrito" {
+  dia lunez {
+    ejercicio "Sentadilla" series 4 reps 8
+  }
+}
